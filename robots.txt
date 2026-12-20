@@ -1,0 +1,5 @@
+# TODO: replace https://inarainc.github.io with the real domain before publishing
+User-agent: *
+Allow: /
+
+Sitemap: https://inarainc.github.io/sitemap.xml

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Price AI Automation Projects (With a Worked $4,950 Example)</title>
+<meta name="description" content="A repeatable method for pricing AI automation projects: hours by phase, complexity multiplier, tool/API costs, contingency and margin — with a fully worked $4,950 example and deposit split.">
+<link rel="canonical" href="https://inarainc.github.io/how-to-price-ai-automation-projects.html">
+<style>
+:root{--ink:#1F2937;--teal:#0F766E;--muted:#6B7280;--line:#E5E7EB;--bg:#F0FDF9}
+*{box-sizing:border-box}body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:0;line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.brand{font-weight:700}.brand span{color:var(--teal)}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:.95rem}
+main{padding:48px 0 64px}h1{font-size:2.2rem;line-height:1.18;margin:.2em 0}h2{margin-top:2.2em;line-height:1.25}h3{margin-top:1.6em}
+.lede{font-size:1.12rem;color:#374151}.accent{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
+.btn.ghost{background:#fff;color:var(--teal);border:2px solid var(--teal)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:24px 0}
+table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:var(--ink);color:#fff}
+td.num,th.num{text-align:right}li{margin:6px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:28px 0 40px}.small{color:var(--muted);font-size:.92rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><a href="index.html" style="color:inherit;text-decoration:none">Agency <span>Ops Kit</span></a></div>
+<nav><a href="ai-agency-client-onboarding-checklist.html">Onboarding</a><a href="how-to-price-ai-automation-projects.html">Pricing</a><a href="ai-automation-client-pipeline-tracker.html">Pipeline</a></nav></div></header>
+<main><div class="wrap">
+<h1>How to price AI automation projects without guessing</h1>
+<p class="lede">Most automation freelancers price from gut feel, then discover the margin during delivery — usually by watching it disappear. Here's the method we use instead: build the price from hours, complexity and costs, then sanity-check the effective hourly rate and break-even hours before anything is sent to the client.</p>
+
+<h2>The formula</h2>
+<p><strong>Quote = ((hours by phase × hourly rate × complexity multiplier) + tool/API costs) × (1 + contingency) ÷ (1 − margin)</strong>, rounded to a clean number, split 50/50 deposit and completion.</p>
+<p>Each input does a specific job:</p>
+<ul>
+<li><strong>Hours by phase</strong> — discovery, build, testing, revisions, launch, handover. Estimating by phase forces you to count the work that isn't "building the workflow", which is where quotes usually leak.</li>
+<li><strong>Hourly rate</strong> — your internal rate, not necessarily what the client sees. The client sees a fixed project price.</li>
+<li><strong>Complexity multiplier (1.0–2.5)</strong> — the honest fudge factor. Clean APIs and one integration: 1.0. Messy data, multiple systems, regulated answers, an unresponsive stakeholder: 1.5–2.5. Write down why you chose it.</li>
+<li><strong>Tool/API costs</strong> — what you'll absorb during the build. Ongoing usage should be on the client's accounts and billing (see the <a href="ai-agency-client-onboarding-checklist.html">onboarding checklist</a>).</li>
+<li><strong>Contingency</strong> — 10% is a sane default for unknowns you can't scope away.</li>
+<li><strong>Margin</strong> — priced as a share of the final quote, not a markup on cost. That's why the formula divides by (1 − margin) instead of multiplying.</li>
+</ul>
+
+<h2>Worked example: a $4,950 quote</h2>
+<p>A typical mid-size build — say an AI receptionist wired into a booking system with human escalation:</p>
+<table>
+<tr><th>Input</th><th class="num">Value</th></tr>
+<tr><td>Hours by phase (discovery, build, testing, launch, handover)</td><td class="num">33 hrs</td></tr>
+<tr><td>Internal hourly rate</td><td class="num">$75</td></tr>
+<tr><td>Complexity multiplier (two integrations, approved-answer boundaries)</td><td class="num">1.25×</td></tr>
+<tr><td>Labour (33 × $75 × 1.25)</td><td class="num">$3,094</td></tr>
+<tr><td>Tool/API costs absorbed during build</td><td class="num">$50</td></tr>
+<tr><td>Subtotal</td><td class="num">$3,144</td></tr>
+<tr><td>Contingency 10% → break-even price</td><td class="num">$3,458</td></tr>
+<tr><td>Margin 30% → $3,458 ÷ 0.70</td><td class="num">$4,940</td></tr>
+<tr><td><strong>Rounded quote</strong></td><td class="num"><strong>$4,950</strong></td></tr>
+<tr><td>Deposit (50%)</td><td class="num">$2,475</td></tr>
+</table>
+<p>Then the two sanity checks that matter more than the quote itself:</p>
+<ul>
+<li><strong>Effective hourly rate:</strong> $4,950 ÷ 33 hrs = <strong>$150/hr</strong>. If that number embarrasses you in either direction, revisit the inputs — don't just nudge the total.</li>
+<li><strong>Break-even hours:</strong> at $75/hr, the quote covers about <strong>52 hours</strong> of your time before you start working for free (after costs and contingency). You estimated 33, so you have roughly 19 hours of overrun buffer. If a project has no buffer, it isn't priced — it's a bet.</li>
+</ul>
+
+<h2>Rules that keep pricing honest</h2>
+<ul>
+<li><strong>Never quote a final price on the discovery call.</strong> A range is fine. The proposal carries the number, priced with the calculator, not adrenaline.</li>
+<li><strong>Price the outcome, check with the calculator.</strong> If the client anchored on value, great — but if the calculator says the margin is negative at the price they want, the answer is a smaller scope, not a discount.</li>
+<li><strong>Discounts come out of scope.</strong> Every price cut removes a deliverable, in writing. Otherwise you've just taught the client your prices are fictional.</li>
+<li><strong>Retainers are priced separately.</strong> Hours per month by activity (monitoring, tweaks, reporting, support) × rate, plus absorbed tool costs, plus margin — with a price floor below which you don't sell. Know how many clients cover your overhead and how many hit your profit target before you need either number.</li>
+<li><strong>Track the estimate against reality.</strong> Log actual hours per project in your <a href="ai-automation-client-pipeline-tracker.html">pipeline tracker</a>. Your next complexity multiplier should come from data, not optimism.</li>
+</ul>
+
+<h2>Common pricing mistakes</h2>
+<ul>
+<li><strong>Forgetting testing and revisions.</strong> AI systems need error handling, fallback paths and answer tuning. If those hours aren't in the quote, they're a donation.</li>
+<li><strong>Absorbing the client's API bill.</strong> Usage belongs on client billing from day one; estimate it in the proposal so there are no surprises.</li>
+<li><strong>Markup instead of margin.</strong> Adding 30% to cost gives you a 23% margin. Dividing by (1 − 0.30) gives you 30%. Over a year of projects, that difference is a salary.</li>
+<li><strong>One number for every client.</strong> The same build for a tidy operator and a chaotic one is not the same project. That's what the complexity multiplier is for.</li>
+</ul>
+
+<div class="card">
+<h2 style="margin-top:0">The calculator version</h2>
+<p>The method above is the whole trick, and it's free to copy into your own spreadsheet. The <a href="index.html">Agency Ops Kit</a> ($49) includes it as a ready-made pricing calculator — project and retainer sheets, margin sensitivity table, deposit split, break-even clients — alongside the pipeline tracker, discovery script, proposal template, onboarding SOP and weekly report template.</p>
+<p><a class="btn" href="https://buy.polar.sh/polar_cl_1d1xEuxkn2oRFKhPFaOUjUeQWB79XPoNYxuyQ49fUGP">Get the Agency Ops Kit — $49</a>
+<a class="btn ghost" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free pipeline tracker</a></p>
+</div>
+
+<p class="small">Next: <a href="ai-agency-client-onboarding-checklist.html">client onboarding checklist</a> · <a href="ai-automation-client-pipeline-tracker.html">what to track in your client pipeline</a></p>
+</div></main>
+<footer><div class="wrap">Agency Ops Kit — digital operations templates by Inara Inc. Questions: use the support email on your Polar receipt.</div></footer>
+</body>
+</html>
