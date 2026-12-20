@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Planner Pipeline &amp; Budget Tracker: Expected Value, Vendor Payments, Fee Pricing</title>
+<meta name="description" content="An enquiry pipeline and per-event budget tracker for event planners and producers — stage-based expected fee value, follow-up flags, budgeted vs actual variance, vendor payment-due warnings — plus a pricing calculator, 12 vendor/client templates and a run sheet SOP.">
+<link rel="canonical" href="https://inarainc.github.io/event-planner-ops-kit.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}:root{--paper:#F4F1EA;--ink:#141310;--mut:#625D52;--acc:#E4572E;--teal:#0F766E;--card:#FBF9F4}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:880px;margin:auto;padding:0 28px}
+header{border-bottom:2px solid var(--ink);position:sticky;top:0;background:rgba(244,241,234,.94);backdrop-filter:blur(10px);z-index:5}
+nav{display:flex;align-items:center;gap:14px;padding:14px 0}nav .logo{width:42px;height:42px;flex:none}
+.word{font-family:Fraunces,serif;font-weight:900;font-size:30px;letter-spacing:.14em;text-decoration:none}.word i{color:var(--acc);font-style:normal}
+nav .links{margin-left:auto;display:flex;gap:26px;font:600 12px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.12em}nav .links a{text-decoration:none}nav .links a:hover{color:var(--acc)}
+main{padding:56px 0 72px}
+.kicker{font:600 12px 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;align-items:center;margin:0 0 18px}.kicker:before{content:"";width:44px;height:8px;background:var(--acc);flex:none}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(38px,6vw,62px);line-height:1.02;letter-spacing:-.015em;margin:0 0 22px}
+h2{font-family:Fraunces,serif;font-weight:900;font-size:clamp(27px,4vw,38px);line-height:1.1;margin:2em 0 .55em;padding-top:.7em;border-top:2px solid var(--ink)}
+h3{font-family:Fraunces,serif;font-weight:600;font-size:23px;line-height:1.2;margin:1.7em 0 .4em}
+p{margin:.8em 0}.lede{font-size:20px;line-height:1.55;color:#35312A}.accent{color:var(--teal)}
+.shot{border:2px solid var(--ink);background:#fff;box-shadow:12px 12px 0 var(--ink);margin:38px 0 46px;transform:rotate(.6deg)}
+.shot-bar{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:2px solid var(--ink);font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.shot img{display:block;width:100%;max-height:560px;object-fit:cover;object-position:top}
+.cover-type{background:var(--c,#141310);color:#fff;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.cover-type span{font-family:Fraunces,serif;font-size:clamp(48px,9vw,84px);line-height:.95;font-weight:900}
+.cover-type small{font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.2em}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 22px;text-decoration:none;font-weight:700;border:2px solid var(--ink);margin:8px 8px 8px 0;transition:background .18s,border-color .18s}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.card{background:var(--ink);color:var(--paper);border:2px solid var(--ink);box-shadow:12px 12px 0 var(--acc);padding:34px;margin:44px 0}
+.card h2{border-top:0;padding-top:0;margin-top:0;color:var(--paper)}
+.card a{color:#FFB59D}.card .btn{background:var(--acc);border-color:var(--acc);color:#fff}.card .btn:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.card .btn.ghost{background:transparent;color:var(--paper);border-color:var(--paper)}.card .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+.card .small{color:#CFC9BB}
+table{border-collapse:collapse;width:100%;margin:22px 0;background:var(--card);border:2px solid var(--ink);font-size:.96rem}
+th,td{border:1px solid #D8D2C4;padding:12px 14px;text-align:left;vertical-align:top}
+th{background:var(--ink);color:var(--paper);font:600 12px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.1em}
+li{margin:7px 0}ul,ol{padding-left:1.4em}
+blockquote{border-left:8px solid var(--acc);margin:24px 0;padding:6px 0 6px 22px;font-family:Fraunces,serif;font-size:22px;line-height:1.4}
+code{font-family:'IBM Plex Mono',monospace;font-size:.88em;background:#EAE4D6;padding:1px 6px;border:1px solid #D8D2C4}
+.small{color:var(--mut);font-size:.92rem}.num{font-family:Fraunces,serif;font-weight:900;color:var(--acc)}
+footer{border-top:2px solid var(--ink);padding:34px 0 50px}
+.foot{display:flex;gap:16px;align-items:center;color:var(--mut);flex-wrap:wrap}footer .logo{width:42px;height:42px;flex:none}
+footer strong{color:var(--ink)}footer .right{margin-left:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:700px){.wrap{padding:0 20px}nav .links a:not(:last-child){display:none}main{padding:40px 0 56px}.card{padding:24px}.shot{box-shadow:8px 8px 0 var(--ink)}table{display:block;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.shot{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a href="index.html" aria-label="INARA home" style="display:flex;align-items:center;gap:14px;text-decoration:none"><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span class="word">INARA<i>.</i></span></a><span class="links"><a href="index.html#kits">Kits</a><a href="index.html#bundle">Bundle</a><a href="index.html#faq">FAQ</a><a href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free tracker</a></span></nav></div></header>
+<main><div class="wrap">
+<p class="kicker">Local business · Ops kit</p>
+<h1>Event planners run other people's budgets: run your pipeline, fees and vendor payments like it</h1>
+<p class="lede">A corporate launch, a festival, a fundraiser — every event is an enquiry you might win, a client budget you must not quietly overspend, and a stack of vendor payments falling due before the doors open. The production craft gets the applause; the operations decide whether you got paid properly for it.</p>
+<figure class="shot"><div class="shot-bar"><span>Events Ops Kit</span><span>INARA</span></div><div class="cover-type" style="--c:#9A3412"><span>Events</span><small>INARA OPS KIT</small></div></figure>
+
+<h2>The pipeline numbers that matter</h2>
+<table>
+<tr><th>Metric</th><th>Formula</th><th>What it tells you</th></tr>
+<tr><td><strong>Expected fee value</strong></td><td>Planning fee quoted × win probability by stage</td><td>Your realistic pipeline. A $12,000 fee at proposal stage (35%) is $4,200 of pipeline, not $12,000. A busy inbox is not a booked season.</td></tr>
+<tr><td><strong>Follow-up flag</strong></td><td>Next follow-up date vs today, per open enquiry</td><td>Which proposals are going cold. Event dates don't wait — a client who hears nothing for a week books the planner who replied.</td></tr>
+<tr><td><strong>Budget variance</strong></td><td>Budgeted − actual/committed, per category</td><td>Where the client's budget is leaking while there's still time to cut, use contingency deliberately, or get written approval for more.</td></tr>
+<tr><td><strong>Vendor outstanding</strong></td><td>Actual/committed − paid so far, with due-date flags</td><td>Cash you need ready, and which suppliers are about to chase you during load-in week.</td></tr>
+</table>
+<p>Worked example: four open enquiries quoting $12,000 (proposal sent, 35%), $18,000 (shortlisted, 55%), $4,500 (discovery call booked, 15%) and $6,000 (new, 5%). Headline pipeline: $40,500. Expected value: $4,200 + $9,900 + $675 + $300 = <strong>$15,075</strong>. Manage the $15,075 — chase the overdue follow-up, help the shortlisted client decide — and the season fills honestly.</p>
+
+<h2>Budget variance, caught early</h2>
+<p>On the kit's example event (300 expected attendees, $80,000 budgeted across venue, catering, AV, entertainment, staffing, marketing, transport and contingency), actual/committed spend is $75,980 — a <strong>$4,020 favourable variance</strong> overall. But catering is $2,100 over its $24,000 line and staffing $400 over, while contingency is untouched. That is the conversation to have with the client in week three, with approvals in writing — not in the final statement. With $42,180 paid and <strong>$33,800 still outstanding</strong> to vendors, the payment-due flags turn that into a cash plan instead of a surprise.</p>
+
+<h2>Price the fee two ways, then choose</h2>
+<p>Planners price by habit: a percentage copied from a peer, or a flat fee that ignores the 40 hours of vendor chasing. Price both ways and compare. Hours × complexity: 60 lead hours at $85 + 40 coordinator at $50 + 30 assistant at $35 = $8,150 labour; × 1.15 complexity = $9,373; plus $1,500 direct costs and $1,200 overhead gives a cost floor of <strong>$12,073</strong>, and at a 25% margin on price, a fee of <strong>$16,097</strong>. Percentage of budget: 12% of a $120,000 managed budget is $14,400 — which on those hours is only a 16.2% margin. Neither number is "right"; the gap between them is the negotiation, made visible. A deposit schedule (30/40/30 in the example) and a complexity × margin sensitivity grid keep discount conversations trading scope instead of silently cutting margin.</p>
+
+<h2>Templates and run sheets, systematised</h2>
+<ul>
+<li><strong>12 vendor &amp; client templates</strong> cover the whole job: enquiry reply, unavailable/not-a-fit with referral, discovery-call booking, proposal send, proposal follow-up, vendor outreach and confirmation, client payment reminder, vendor invoice/payment message, final-details request, week-before run-sheet confirmation, thank-you/review/debrief.</li>
+<li><strong>Run sheet SOP:</strong> header with every contact and approval reference, timeline template with an owner per block, week-before checklist, day-of rules, and contingencies — vendor no-show, weather, AV failure, overruns, attendee incidents — decided calmly in advance.</li>
+<li><strong>Honest limits:</strong> no template creates enquiries or guarantees bookings or attendance. Contracts, insurance, permits, crowd/fire safety and tax vary by event type and place; use your own contracts reviewed locally and follow venue and local-authority rules.</li>
+</ul>
+
+<div class="card">
+<h2 style="margin-top:0">Get the kit, or start free</h2>
+<p>The <strong>Event Planner Ops Kit</strong> contains the pipeline &amp; budget tracker, pricing calculator, 12 templates and run sheet SOP above. $49 one-time.</p>
+<p><a class="btn" href="https://buy.polar.sh/polar_cl_441AD8cTpe0z7oXXkotvs6NKO2JmOnYpcXE9X291rLv">Get the Event Planner Ops Kit — $49</a>
+<a class="btn ghost" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free pipeline tracker</a></p>
+<p class="small">Running a different business? Inara makes ops kits for <a href="wedding-vendor-ops-kit.html">wedding vendors</a>, <a href="restaurant-ops-kit.html">restaurants</a> and <a href="creator-ops-kit.html">creators</a> too.</p>
+</div>
+
+<h2>FAQ</h2>
+<h3>I do corporate/social/festivals — not weddings. Does it fit?</h3>
+<p>Yes, that's who it's for. Event type is a dropdown (corporate, launch, private/social, festival, fundraiser, exhibition), attendees and managed budget are first-class fields, and the budget sheet is built around vendor categories. Wedding couples are a different product entirely.</p>
+<h3>Percentage of budget or flat fee — which should I charge?</h3>
+<p>The calculator shows both, with margin and effective hourly rate under each. If the percentage fee sits below your cost floor, the scope is underpaid: rescope, raise the percentage, or set a minimum fee. The kit makes the trade-off visible; your market decides the number.</p>
+<h3>Will this get me more events?</h3>
+<p>No template can promise that. It makes sure the enquiries you do get are followed up, priced above your cost floor, budgeted without silent overages, and delivered from a run sheet — so fewer of them leak away.</p>
+<h3>Spreadsheet or app?</h3>
+<p>Spreadsheet (Excel/Google Sheets compatible), deliberately: no subscription, your client data stays yours, and every formula is visible and editable.</p>
+</div></main>
+<footer><div class="wrap"><div class="foot"><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span><strong>INARA.</strong> Ops kits for every profession. Questions: use the support email on your Polar receipt.</span><span class="right">© 2026 Inara Inc.</span></div></div></footer>
+</body>
+</html>

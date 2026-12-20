@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounting Firm Client &amp; Deadline Tracker: Recurring Tasks, Retainer Pricing and Month-End Workflow for Solo &amp; Small Firms</title>
+<meta name="description" content="A client, deadlines and recurring-tasks tracker for solo accountants, bookkeepers and small firms — overdue/due-soon flags, completion %, clients by service, recurring fees — plus a retainer/per-service fee calculator with break-even clients, 10 client templates and a month-end SOP. Operations only, not tax or accounting advice.">
+<link rel="canonical" href="https://inarainc.github.io/accountant-ops-kit.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}:root{--paper:#F4F1EA;--ink:#141310;--mut:#625D52;--acc:#E4572E;--teal:#0F766E;--card:#FBF9F4}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:880px;margin:auto;padding:0 28px}
+header{border-bottom:2px solid var(--ink);position:sticky;top:0;background:rgba(244,241,234,.94);backdrop-filter:blur(10px);z-index:5}
+nav{display:flex;align-items:center;gap:14px;padding:14px 0}nav .logo{width:42px;height:42px;flex:none}
+.word{font-family:Fraunces,serif;font-weight:900;font-size:30px;letter-spacing:.14em;text-decoration:none}.word i{color:var(--acc);font-style:normal}
+nav .links{margin-left:auto;display:flex;gap:26px;font:600 12px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.12em}nav .links a{text-decoration:none}nav .links a:hover{color:var(--acc)}
+main{padding:56px 0 72px}
+.kicker{font:600 12px 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;align-items:center;margin:0 0 18px}.kicker:before{content:"";width:44px;height:8px;background:var(--acc);flex:none}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(38px,6vw,62px);line-height:1.02;letter-spacing:-.015em;margin:0 0 22px}
+h2{font-family:Fraunces,serif;font-weight:900;font-size:clamp(27px,4vw,38px);line-height:1.1;margin:2em 0 .55em;padding-top:.7em;border-top:2px solid var(--ink)}
+h3{font-family:Fraunces,serif;font-weight:600;font-size:23px;line-height:1.2;margin:1.7em 0 .4em}
+p{margin:.8em 0}.lede{font-size:20px;line-height:1.55;color:#35312A}.accent{color:var(--teal)}
+.shot{border:2px solid var(--ink);background:#fff;box-shadow:12px 12px 0 var(--ink);margin:38px 0 46px;transform:rotate(.6deg)}
+.shot-bar{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:2px solid var(--ink);font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.shot img{display:block;width:100%;max-height:560px;object-fit:cover;object-position:top}
+.cover-type{background:var(--c,#141310);color:#fff;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.cover-type span{font-family:Fraunces,serif;font-size:clamp(48px,9vw,84px);line-height:.95;font-weight:900}
+.cover-type small{font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.2em}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 22px;text-decoration:none;font-weight:700;border:2px solid var(--ink);margin:8px 8px 8px 0;transition:background .18s,border-color .18s}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.card{background:var(--ink);color:var(--paper);border:2px solid var(--ink);box-shadow:12px 12px 0 var(--acc);padding:34px;margin:44px 0}
+.card h2{border-top:0;padding-top:0;margin-top:0;color:var(--paper)}
+.card a{color:#FFB59D}.card .btn{background:var(--acc);border-color:var(--acc);color:#fff}.card .btn:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.card .btn.ghost{background:transparent;color:var(--paper);border-color:var(--paper)}.card .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+.card .small{color:#CFC9BB}
+table{border-collapse:collapse;width:100%;margin:22px 0;background:var(--card);border:2px solid var(--ink);font-size:.96rem}
+th,td{border:1px solid #D8D2C4;padding:12px 14px;text-align:left;vertical-align:top}
+th{background:var(--ink);color:var(--paper);font:600 12px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.1em}
+li{margin:7px 0}ul,ol{padding-left:1.4em}
+blockquote{border-left:8px solid var(--acc);margin:24px 0;padding:6px 0 6px 22px;font-family:Fraunces,serif;font-size:22px;line-height:1.4}
+code{font-family:'IBM Plex Mono',monospace;font-size:.88em;background:#EAE4D6;padding:1px 6px;border:1px solid #D8D2C4}
+.small{color:var(--mut);font-size:.92rem}.num{font-family:Fraunces,serif;font-weight:900;color:var(--acc)}
+footer{border-top:2px solid var(--ink);padding:34px 0 50px}
+.foot{display:flex;gap:16px;align-items:center;color:var(--mut);flex-wrap:wrap}footer .logo{width:42px;height:42px;flex:none}
+footer strong{color:var(--ink)}footer .right{margin-left:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:700px){.wrap{padding:0 20px}nav .links a:not(:last-child){display:none}main{padding:40px 0 56px}.card{padding:24px}.shot{box-shadow:8px 8px 0 var(--ink)}table{display:block;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.shot{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a href="index.html" aria-label="INARA home" style="display:flex;align-items:center;gap:14px;text-decoration:none"><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span class="word">INARA<i>.</i></span></a><span class="links"><a href="index.html#kits">Kits</a><a href="index.html#bundle">Bundle</a><a href="index.html#faq">FAQ</a><a href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free tracker</a></span></nav></div></header>
+<main><div class="wrap">
+<p class="kicker">Services · Ops kit</p>
+<h1>The solo accounting firm operating system: clients, deadlines, recurring tasks and fees in one spreadsheet</h1>
+<p class="lede">Most small accounting and bookkeeping firms don't lose money on bad technical work. They lose it on drift: documents chased too late, a recurring task nobody owns, a retainer priced two years ago for half the current volume. Those are operations problems — and they fit in one honest tracker, reviewed for 30 minutes every week.</p>
+<figure class="shot"><div class="shot-bar"><span>Accountant Ops Kit</span><span>INARA</span></div><div class="cover-type" style="--c:#1C4A3E"><span>Accountant</span><small>INARA OPS KIT</small></div></figure>
+
+<h2>Every recurring task needs an owner and a date</h2>
+<p>One row per recurring job — monthly close, payroll run, report pack, year-end preparation — with frequency, owner and due date. The sheet counts days and flags the row:</p>
+<table>
+<tr><th>Flag</th><th>Meaning</th></tr>
+<tr><td>🔴 OVERDUE</td><td>Due date has passed. Act today; verify against the official source.</td></tr>
+<tr><td>🟠 DUE ≤7 DAYS</td><td>This week's real work list.</td></tr>
+<tr><td>🟡 DUE ≤30 DAYS</td><td>Request documents now, while there's still time.</td></tr>
+<tr><td>⚠ NO DUE DATE</td><td>An open task with no date is a task nobody owns.</td></tr>
+</table>
+<p>Mark a task Done and the next due date rolls forward by its frequency — weekly, monthly, quarterly or annual — so next cycle's row takes seconds to create. External deadlines sit on their own sheet with an internal target a few days earlier and a "verified against official source" tick. To be plain: a spreadsheet counts days; it does not calculate statutory filing, payment or payroll deadlines, and it never replaces checking the official calendar for your jurisdiction.</p>
+
+<h2>Know your book at a glance</h2>
+<p>The dashboard totals what a small firm actually runs on: active clients by service, monthly and annualised recurring fees, average fee per client, task completion %, and how many jobs are stuck waiting on the client. In the kit's worked example, 5 active clients produce $2,450/month in recurring fees (a $490 average), with 3 of 8 recurring tasks done — 37.5% completion, 1 overdue, 2 waiting on client. Three numbers that tell you whether to chase documents, staff up, or review fees this week.</p>
+
+<h2>Price retainers from hours, not vibes</h2>
+<p>A defensible monthly fee is arithmetic: <code>fee = (hours × rate × complexity + software) × (1 + overhead) ÷ (1 − margin)</code>. At 11 hours a month, a $75 blended rate, 1.15 complexity, $40 of software, 10% overhead and 20% margin, that's $948.75 of labour, a $1,087.63 cost base with overhead, and a <strong>$1,359.53 monthly fee</strong> — quoted as $1,360, an effective $123.59/hr, with ±25% hour sensitivity shown before you commit. The same calculator prices each service line into a package and works out break-even clients: $1,000 of fixed costs at $400 contribution per client breaks even at 3 clients; adding a $6,000 target owner pay needs 18 — and a capacity check flags when that target exceeds the hours you actually have. Scope, exclusions and what triggers a fee review go in writing, with whatever fee disclosure your professional body requires.</p>
+
+<h2>The 30-minute weekly review</h2>
+<ol>
+<li><strong>Red first:</strong> overdue tasks and deadlines; unverified dates verified against official sources.</li>
+<li><strong>Documents:</strong> everything waiting on a client gets chased — kindly once, firmly once.</li>
+<li><strong>Ownership:</strong> every active client gets a next action; every open task gets a date.</li>
+<li><strong>Money:</strong> invoices out, overdue fees chased, retainers running over their priced hours flagged for review.</li>
+</ol>
+
+<div class="card">
+<h2 style="margin-top:0">Get the Accountant Ops Kit — $59</h2>
+<p>Client, deadlines &amp; recurring-tasks tracker (overdue/due-soon flags, completion %, clients by service, recurring fees), fee calculator (monthly retainer, per-service pricing, break-even clients), 10 client templates, and a month-end workflow SOP. One-time payment, free updates, no subscription.</p>
+<p><a class="btn" href="https://buy.polar.sh/polar_cl_d2heJy6PVOOeyGTNMmbPHGjq6XxFlSxjuFZO41UsMWj">Get the Accountant Ops Kit — $59</a>
+<a class="btn ghost" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free pipeline tracker</a></p>
+<p class="small">Honest notes: operations templates and spreadsheets only — not tax, accounting, audit or legal advice, not accounting or practice-management software, and not a substitute for your professional diary. The tracker counts days to dates you enter and verify; it does not calculate statutory filing, payment or payroll deadlines. Engagement terms, client money, confidentiality, retention and fee disclosure follow your jurisdiction's professional rules. Example figures are illustrations, not benchmarks or income promises.</p>
+</div>
+
+<p>Running a different kind of practice? See the other <a href="index.html">Inara Ops Kits</a> — same engine, tuned per niche.</p>
+</div></main>
+<footer><div class="wrap"><div class="foot"><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span><strong>INARA.</strong> Ops kits for every profession. Questions: use the support email on your Polar receipt.</span><span class="right">© 2026 Inara Inc.</span></div></div></footer>
+</body>
+</html>
