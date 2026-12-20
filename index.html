@@ -1,73 +1,125 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INARA — Operations Templates & Ops Kits for Every Profession</title>
-<meta name="description" content="INARA ops kits: pipeline trackers, pricing calculators, scripts and SOPs for agencies, creators, real estate, ecommerce, coaches, restaurants, clinics, SaaS founders and more. One-time prices, instant download.">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INARA — Operations Templates &amp; Ops Kits for Every Profession</title>
+<meta name="description" content="INARA ops kits: pipeline trackers, pricing calculators, scripts and SOPs for 17 professions. One-time payment, instant download, no subscription.">
 <link rel="canonical" href="https://inarainc.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1F2937;--teal:#0F766E;--muted:#6B7280;--line:#E5E7EB;--bg:#F0FDF9}
-*{box-sizing:border-box}body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:0;line-height:1.65}
-.wrap{max-width:900px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
-.brand{font-weight:700}.brand span{color:var(--teal)}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:.95rem}
-main{padding:48px 0 64px}h1{font-size:2.4rem;line-height:1.15;margin:.2em 0}h2{margin-top:2.2em}
-.lede{font-size:1.15rem;color:#374151}.accent{color:var(--teal)}
-.btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
-.btn.ghost{background:#fff;color:var(--teal);border:2px solid var(--teal)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
-.bundle{background:var(--ink);color:#fff;border-radius:12px;padding:28px;margin:32px 0}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:28px 0 40px}
-.small{color:var(--muted);font-size:.92rem}
+*{box-sizing:border-box}:root{--paper:#F4F1EA;--ink:#141310;--mut:#625D52;--line:#141310;--acc:#E4572E;--teal:#0F766E}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit} .wrap{max-width:1280px;margin:auto;padding:0 28px}
+header{border-bottom:2px solid var(--ink);position:sticky;top:0;background:rgba(244,241,234,.94);backdrop-filter:blur(10px);z-index:5}
+nav{display:flex;align-items:center;gap:16px;padding:14px 0} .logo{width:42px;height:42px} .word{font-family:Fraunces,serif;font-weight:900;font-size:30px;letter-spacing:.14em} .word i{color:var(--acc);font-style:normal}
+nav .links{margin-left:auto;display:flex;gap:26px;font:600 12px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.12em} nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 22px;text-decoration:none;font-weight:700;border:2px solid var(--ink)} .btn:hover{background:var(--acc);border-color:var(--acc)} .btn.ghost{background:transparent;color:var(--ink)} .btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.hero{padding:64px 0 0} .kicker{font:600 12px 'IBM Plex Mono';letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;align-items:center} .kicker:before{content:"";width:44px;height:8px;background:var(--acc)}
+h1{font-family:Fraunces,serif;font-size:clamp(52px,8.5vw,118px);line-height:.92;letter-spacing:-.02em;margin:22px 0;max-width:11ch;font-weight:900} h1 em{font-style:italic;color:var(--teal)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end} .lede{font-size:20px;line-height:1.55;color:#35312A;max-width:52ch} .cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0} .facts{font:600 12px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.1em;color:var(--mut)}
+.shot{border:2px solid var(--ink);background:#fff;box-shadow:14px 14px 0 var(--ink);transform:rotate(1.2deg)} .shot-bar{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:2px solid var(--ink);font:600 11px 'IBM Plex Mono';letter-spacing:.12em} .shot img{display:block;width:100%}
+.ticker{margin:70px 0 0;border-block:2px solid var(--ink);padding:12px 0;overflow:hidden;white-space:nowrap;font-family:Fraunces,serif;font-size:24px;font-weight:600} .ticker span{margin:0 18px} .ticker b{color:var(--acc)}
+section{padding:72px 0} .sec-head{display:flex;align-items:baseline;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:30px} .sec-head h2{font-family:Fraunces,serif;font-size:clamp(36px,5vw,60px);margin:0;line-height:1} .sec-head p{margin-left:auto;color:var(--mut);max-width:38ch}
+.bundle{background:var(--ink);color:var(--paper);padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;border:2px solid var(--ink);box-shadow:14px 14px 0 var(--acc)} .bundle h2{font-family:Fraunces,serif;font-size:clamp(40px,6vw,72px);line-height:.95;margin:8px 0} .bundle .price{font-family:Fraunces,serif;font-size:76px;color:#FFB59D} .bundle ul{columns:2;line-height:2;padding-left:18px} .bundle .btn{background:var(--acc);border-color:var(--acc);color:#fff}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px} .filters button{font:600 12px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.1em;padding:10px 16px;border:2px solid var(--ink);background:transparent;cursor:pointer} .filters button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px} .card{border:2px solid var(--ink);background:#FBF9F4;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s} .card:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink)} .card[hidden]{display:none}
+.cover{background:var(--c);color:#fff;padding:16px 16px 0;min-height:230px;display:flex;flex-direction:column} .cover-top{display:flex;align-items:center;gap:12px;font:600 10px 'IBM Plex Mono';letter-spacing:.16em;margin-bottom:14px} .cover-top svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-left:auto} .num{font-family:Fraunces,serif;font-size:28px}
+.cover img{width:100%;height:165px;object-fit:cover;object-position:top;border:2px solid var(--ink);background:#fff;display:block;margin-top:auto}
+.cover-type{margin-top:auto;border:2px solid rgba(255,255,255,.85);height:165px;display:flex;flex-direction:column;justify-content:space-between;padding:18px} .cover-type span{font-family:Fraunces,serif;font-size:44px;line-height:.95;font-weight:900} .cover-type small{font:600 10px 'IBM Plex Mono';letter-spacing:.2em}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1} .card h3{font-family:Fraunces,serif;font-size:27px;line-height:1.05;margin:0} .card p{color:var(--mut);line-height:1.55;margin:0;flex:1} .row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #D8D2C4;padding-top:14px} .row strong{font-size:22px} .row span{display:flex;gap:16px;font-weight:700} .buy{color:var(--acc);text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink)} .step{padding:30px;border-right:2px solid var(--ink)} .step:last-child{border:0} .step b{font-family:Fraunces,serif;font-size:54px;color:var(--acc)} .step h3{font-family:Fraunces,serif;font-size:28px}
+details{border-bottom:2px solid var(--ink);padding:18px 0} summary{font-family:Fraunces,serif;font-size:24px;cursor:pointer} footer{border-top:2px solid var(--ink);padding:34px 0 50px;display:flex;gap:16px;align-items:center;color:var(--mut)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px} @media(max-width:960px){.hero-grid,.bundle{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.step{border-right:0;border-bottom:2px solid var(--ink)}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}nav .links a:not(:last-child){display:none}.bundle{padding:28px}.bundle ul{columns:1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header><div class="wrap"><div class="brand">INARA <span>Ops Kits</span></div>
-<nav><a href="#products">Products</a><a href="#bundle">All-Access Bundle</a><a href="ai-agency-client-onboarding-checklist.html">Guides</a></nav></div></header>
-<main><div class="wrap">
-<p class="accent"><strong>Operations templates for people who sell their work</strong></p>
-<h1>Your business runs on sticky notes. INARA fixes the operations layer.</h1>
-<p class="lede">Every INARA kit is the same proven engine — pipeline tracker, pricing calculator, scripts and SOPs — built for your profession. Spreadsheets and docs you use today, not courses you watch someday. One-time price, instant download, free updates for buyers.</p>
-<p><a class="btn" href="https://buy.polar.sh/polar_cl_xpKOW0SSXPc3V7bkowp9R8KErlaWbxT1lkBtl0XEM0V">All-Access Bundle — $199</a>
-<a class="btn ghost" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Start with the free tracker</a></p>
+<header><div class="wrap"><nav><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span class="word">INARA<i>.</i></span><span class="links"><a href="#kits">Kits</a><a href="#bundle">Bundle</a><a href="#faq">FAQ</a><a href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free tracker</a></span></nav></div></header>
+<main class="wrap">
+<div class="hero"><p class="kicker">Operations templates · Est. 2026 · 17 professions</p>
+<div class="hero-grid"><div><h1>Run the business. <em>Skip the busywork.</em></h1>
+<p class="lede">INARA makes ops kits for people who sell their work: the pipeline tracker, pricing calculator, scripts and SOPs your profession actually runs on. Spreadsheets and documents you use today — not software you log into.</p>
+<div class="cta"><a class="btn" href="#kits">Browse the kits</a><a class="btn ghost" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Start free</a></div>
+<p class="facts">One-time payment · Instant download · No subscription</p></div>
+<figure class="shot" style="margin:0"><div class="shot-bar"><span>AGENCY OPS KIT — PRICING CALCULATOR</span><span>● LIVE FILE</span></div><img src="assets/agency.png" alt="Actual Agency Ops Kit pricing calculator spreadsheet"></figure></div>
+<div class="ticker" aria-hidden="true"><span>Pipeline <b>✦</b></span><span>Pricing <b>✦</b></span><span>Scripts <b>✦</b></span><span>SOPs <b>✦</b></span><span>Follow-ups <b>✦</b></span><span>Pipeline <b>✦</b></span><span>Pricing <b>✦</b></span><span>Scripts <b>✦</b></span><span>SOPs <b>✦</b></span></div></div>
 
-<div class="bundle" id="bundle"><h2 style="margin-top:0">INARA All-Access Bundle — $199</h2>
-<p>Every kit below in one download: agency, workflow pack, creator, real estate, ecommerce, coach, freelancer, restaurant, salon &amp; gym, Airbnb, course, clinic, podcaster, SaaS, lawyer, wedding vendor and newsletter. Buy once, run any business you start next.</p>
-<p><a class="btn" href="https://buy.polar.sh/polar_cl_xpKOW0SSXPc3V7bkowp9R8KErlaWbxT1lkBtl0XEM0V">Get the All-Access Bundle — $199</a></p></div>
+<section id="bundle"><div class="bundle"><div><p class="kicker" style="color:#FFB59D">The whole shelf</p><h2>INARA All-Access Bundle</h2>
+<p>Every kit below in one download — all 17 niches, for operators who run more than one thing (or plan to).</p>
+<ul><li>AI agency + workflows</li><li>Creator, podcast, newsletter</li><li>Real estate &amp; ecommerce</li><li>Coach &amp; freelancer</li><li>Restaurant, salon, clinic</li><li>Airbnb, course, SaaS</li><li>Lawyer &amp; wedding vendor</li><li>Free tracker included</li></ul></div>
+<div><div class="price">$199</div><p>One-time. Lifetime access to this bundle version.</p><a class="btn" href="https://buy.polar.sh/polar_cl_xpKOW0SSXPc3V7bkowp9R8KErlaWbxT1lkBtl0XEM0V">Get everything →</a></div></div></section>
 
-<h2 id="products">All products</h2>
-<div class="grid">
-<div class="card"><p class="accent"><strong>AI-automation freelancers & small agencies</strong></p><h3 style="margin-top:.2em">Client Intake & Pipeline Tracker — Free</h3><p>Pipeline stages with deal values, live dashboard, delivery board, invoice tracker with overdue flags.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Download free</a> <a href="ai-automation-client-pipeline-tracker.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>AI-automation freelancers & small agencies</strong></p><h3 style="margin-top:.2em">Agency Ops Kit — $49</h3><p>Discovery script, proposal template, pricing calculator, onboarding SOP, weekly client report.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_1d1xEuxkn2oRFKhPFaOUjUeQWB79XPoNYxuyQ49fUGP">Get it — $49</a> <a href="how-to-price-ai-automation-projects.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>AI-automation freelancers & small agencies</strong></p><h3 style="margin-top:.2em">Automation Workflow Pack — $79</h3><p>7 importable n8n workflows + Make blueprints: lead intake, invoice reminders, reporting, onboarding and more.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_1KZWMFEqRUncmtZoqriF9H0ZVgcivBjEu8szi1GKcJc">Get it — $79</a> <a href="automation-workflow-templates.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Content creators</strong></p><h3 style="margin-top:.2em">Creator Ops Kit — $39</h3><p>Content calendar, sponsorship pipeline, rate-card calculator, brand-deal scripts.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_95N2xIVxmyp3xdgMm92UqF0QS76EJJQl1Voon13QRHI">Get it — $39</a> <a href="creator-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Real estate agents</strong></p><h3 style="margin-top:.2em">Real Estate Agent Ops Kit — $49</h3><p>Buyer/seller pipeline, commission calculator, listing scripts, follow-up templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_Wo66WnSoSQLL5Yz7lcMSsTFlQh40u9Na7OagG4dvPW9">Get it — $49</a> <a href="real-estate-agent-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Shopify / Amazon / Etsy sellers</strong></p><h3 style="margin-top:.2em">Ecommerce Seller Ops Kit — $49</h3><p>Store P&L, product margins, inventory reorder points, launch checklist, supplier scripts.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_bd7ZDoHyUVCKrgHAWh2dxFQJsDuoyUmNrqlh906JQTv">Get it — $49</a> <a href="ecommerce-seller-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Coaches & consultants</strong></p><h3 style="margin-top:.2em">Coach & Consultant Ops Kit — $49</h3><p>Client pipeline, session tracker, pricing calculator, onboarding and renewal templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_ybz1rRCynXiDcjc0qPaawHvdbbsl37sbYz6Oe1PPY0M">Get it — $49</a> <a href="coach-consultant-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Freelancers</strong></p><h3 style="margin-top:.2em">Freelancer Ops Kit — $39</h3><p>Project pipeline, rate calculator, proposal and invoice templates, client follow-ups.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_ZGxcOOBsnWGxBdyTqO7QMOi7eqDEyKOdjsbqJ4a2jZH">Get it — $39</a> <a href="freelancer-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Restaurants & cafes</strong></p><h3 style="margin-top:.2em">Restaurant Ops Kit — $49</h3><p>Daily sales and cost tracker, menu costing, staff rota, supplier and review templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_cA3VH3Ml8pbwJTjVfIOMvARMlX3iy2jrOTlI33x2tmE">Get it — $49</a> <a href="restaurant-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Salons, spas & gyms</strong></p><h3 style="margin-top:.2em">Salon & Gym Ops Kit — $49</h3><p>Membership and appointment tracker, package pricing, retention follow-up templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_fXTofy85i9iB8kga2HE5LB0FYEPDPercLVILu2ahEHV">Get it — $49</a> <a href="salon-gym-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Airbnb & short-stay hosts</strong></p><h3 style="margin-top:.2em">Airbnb Host Ops Kit — $39</h3><p>Booking and revenue tracker, cleaning checklists, guest message templates, pricing log.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_9qaVtIAV60QYfmsniOiqPCCicD6aRgphzXGHR2XwNFj">Get it — $39</a> <a href="airbnb-host-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Course creators</strong></p><h3 style="margin-top:.2em">Course Creator Ops Kit — $49</h3><p>Launch planner, student pipeline, pricing calculator, email and webinar templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_MQJUAYEm3ZguQszbJKHHpomuZRLs9GCf4Sz9O1d5iBV">Get it — $49</a> <a href="course-creator-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Clinics & practices</strong></p><h3 style="margin-top:.2em">Clinic Ops Kit — $49</h3><p>Appointment and follow-up tracker, package pricing, patient communication templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_B3dhlMqnIUhUsiiYeCNoVY1c2dhax7Bxn5DfF3YkPKU">Get it — $49</a> <a href="clinic-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Podcasters</strong></p><h3 style="margin-top:.2em">Podcaster Ops Kit — $39</h3><p>Episode pipeline, sponsor tracker and rate calculator, guest outreach templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_k9k1jwwb4xldmv6roJ09gTpCThyOYRUgOVTaz0dTnkD">Get it — $39</a> <a href="podcaster-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>SaaS founders</strong></p><h3 style="margin-top:.2em">SaaS Founder Ops Kit — $59</h3><p>Metrics dashboard, pricing calculator, launch checklist, investor update templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_YiQ4CkYbeJAuWK2aU3cwztXIqbvADOVGJDOvX0z7yNA">Get it — $59</a> <a href="saas-founder-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Lawyers & small firms</strong></p><h3 style="margin-top:.2em">Lawyer Ops Kit — $59</h3><p>Matter pipeline, fee calculator, client intake and follow-up templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_KKpdg2uYlIWpJwWIZ6aRZzqRDCwVLB2ODrne14NiqNO">Get it — $59</a> <a href="lawyer-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Wedding vendors</strong></p><h3 style="margin-top:.2em">Wedding Vendor Ops Kit — $49</h3><p>Booking pipeline, package pricing calculator, contracts checklist, client follow-ups.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_MT3Ya6k49WRs5YD8fYXNTD5zCD4zUHIxhFn8U0cpjdU">Get it — $49</a> <a href="wedding-vendor-ops-kit.html">Read the guide</a></p></div>
-<div class="card"><p class="accent"><strong>Newsletter writers</strong></p><h3 style="margin-top:.2em">Newsletter Writer Ops Kit — $39</h3><p>Subscriber and sponsor tracker, rate calculator, issue planner, outreach templates.</p><p><a class="btn" href="https://buy.polar.sh/polar_cl_J2VHcnD1RcHonMVfkD2POO8e5MIrwGxawhT5j2pL2Ge">Get it — $39</a> <a href="newsletter-writer-ops-kit.html">Read the guide</a></p></div>
-</div>
+<section id="kits"><div class="sec-head"><h2>The catalogue</h2><p>Real screenshots from the actual files. Pick your profession; the system is already built.</p></div>
+<div class="filters" role="group" aria-label="Filter kits">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="ai">AI &amp; software</button><button aria-pressed="false" data-f="creators">Creators</button><button aria-pressed="false" data-f="services">Services</button><button aria-pressed="false" data-f="local">Local</button><button aria-pressed="false" data-f="commerce">Commerce</button></div>
+<div class="grid"><article class="card" data-cat="ai">
+ <div class="cover" style="--c:#0F766E"><div class="cover-top"><span class="num">01</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg><span>AI & SOFTWARE</span></div><div class="cover-type"><span>Client</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Client Intake & Pipeline Tracker</h3><p>Pipeline stages, deal values, delivery board, invoice tracker with overdue flags.</p><div class="row"><strong>Free</strong><span><a href="ai-automation-client-pipeline-tracker.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Get it →</a></span></div></div></article>
+<article class="card" data-cat="ai">
+ <div class="cover" style="--c:#0F766E"><div class="cover-top"><span class="num">02</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 8v8M19 8v8"/></svg><span>AI & SOFTWARE</span></div><img src="assets/agency.png" alt="Actual Agency Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Agency Ops Kit</h3><p>Discovery script, proposal template, pricing calculator, onboarding SOP, weekly client report.</p><div class="row"><strong>$49</strong><span><a href="ai-agency-client-onboarding-checklist.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_1d1xEuxkn2oRFKhPFaOUjUeQWB79XPoNYxuyQ49fUGP">Get it →</a></span></div></div></article>
+<article class="card" data-cat="ai">
+ <div class="cover" style="--c:#134E4A"><div class="cover-top"><span class="num">03</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5a2 2 0 100 4 2 2 0 000-4zm12 10a2 2 0 100 4 2 2 0 000-4zM8 7h6a4 4 0 014 4v4"/></svg><span>AI & SOFTWARE</span></div><div class="cover-type"><span>Automation</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Automation Workflow Pack</h3><p>Seven n8n + Make workflows: lead intake, invoice reminders, reporting, onboarding.</p><div class="row"><strong>$79</strong><span><a href="automation-workflow-templates.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_1KZWMFEqRUncmtZoqriF9H0ZVgcivBjEu8szi1GKcJc">Get it →</a></span></div></div></article>
+<article class="card" data-cat="creators">
+ <div class="cover" style="--c:#C2410C"><div class="cover-top"><span class="num">04</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l2 5 5 .7-3.6 3.5.9 5.3L12 17l-4.3 2.5.9-5.3L5 10.7 10 10z"/></svg><span>CREATORS</span></div><img src="assets/creator.png" alt="Actual Creator Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Creator Ops Kit</h3><p>Content calendar, sponsorship pipeline, rate-card calculator, brand-deal scripts.</p><div class="row"><strong>$39</strong><span><a href="creator-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_95N2xIVxmyp3xdgMm92UqF0QS76EJJQl1Voon13QRHI">Get it →</a></span></div></div></article>
+<article class="card" data-cat="services">
+ <div class="cover" style="--c:#92400E"><div class="cover-top"><span class="num">05</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v9h12v-9"/></svg><span>SERVICES</span></div><img src="assets/real-estate.png" alt="Actual Real Estate Agent Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Real Estate Agent Ops Kit</h3><p>Lead & listing pipeline, weighted commission, commission calculator, follow-up templates.</p><div class="row"><strong>$49</strong><span><a href="real-estate-agent-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_Wo66WnSoSQLL5Yz7lcMSsTFlQh40u9Na7OagG4dvPW9">Get it →</a></span></div></div></article>
+<article class="card" data-cat="commerce">
+ <div class="cover" style="--c:#1D4ED8"><div class="cover-top"><span class="num">06</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2l2 11h10l2-8H7M9 21a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z"/></svg><span>COMMERCE</span></div><img src="assets/ecommerce.png" alt="Actual Ecommerce Seller Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Ecommerce Seller Ops Kit</h3><p>Per-unit margins, inventory reorder points, monthly P&L, supplier scripts.</p><div class="row"><strong>$49</strong><span><a href="ecommerce-seller-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_bd7ZDoHyUVCKrgHAWh2dxFQJsDuoyUmNrqlh906JQTv">Get it →</a></span></div></div></article>
+<article class="card" data-cat="services">
+ <div class="cover" style="--c:#7C2D12"><div class="cover-top"><span class="num">07</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12a4 4 0 108 0 4 4 0 00-8 0zM4 20c1-3 4-4 8-4s7 1 8 4"/></svg><span>SERVICES</span></div><img src="assets/coach.png" alt="Actual Coach &amp; Consultant Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Coach & Consultant Ops Kit</h3><p>Client pipeline, session packages, pricing calculator, discovery script, accountability SOP.</p><div class="row"><strong>$49</strong><span><a href="coach-consultant-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_ybz1rRCynXiDcjc0qPaawHvdbbsl37sbYz6Oe1PPY0M">Get it →</a></span></div></div></article>
+<article class="card" data-cat="services">
+ <div class="cover" style="--c:#334155"><div class="cover-top"><span class="num">08</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM9 7V5h6v2"/></svg><span>SERVICES</span></div><img src="assets/freelancer.png" alt="Actual Freelancer Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Freelancer Ops Kit</h3><p>Project & invoice tracker, effective hourly rate, rate calculator, proposal templates.</p><div class="row"><strong>$39</strong><span><a href="freelancer-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_ZGxcOOBsnWGxBdyTqO7QMOi7eqDEyKOdjsbqJ4a2jZH">Get it →</a></span></div></div></article>
+<article class="card" data-cat="local">
+ <div class="cover" style="--c:#991B1B"><div class="cover-top"><span class="num">09</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8M4 3v5a3 3 0 006 0V3M7 11v10M17 3c-2 3-2 7 0 9v9"/></svg><span>LOCAL BUSINESS</span></div><img src="assets/restaurant.png" alt="Actual Restaurant Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Restaurant Ops Kit</h3><p>Recipe food costs, menu engineering, prime-cost log, rota, review templates.</p><div class="row"><strong>$49</strong><span><a href="restaurant-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_cA3VH3Ml8pbwJTjVfIOMvARMlX3iy2jrOTlI33x2tmE">Get it →</a></span></div></div></article>
+<article class="card" data-cat="local">
+ <div class="cover" style="--c:#831843"><div class="cover-top"><span class="num">10</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18M6 4a2 2 0 100 4 2 2 0 000-4zm0 12a2 2 0 100 4 2 2 0 000-4z"/></svg><span>LOCAL BUSINESS</span></div><img src="assets/salon-gym.png" alt="Actual Salon &amp; Gym Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Salon & Gym Ops Kit</h3><p>Memberships, appointments, MRR & churn, rebooking and winback templates.</p><div class="row"><strong>$49</strong><span><a href="salon-gym-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_fXTofy85i9iB8kga2HE5LB0FYEPDPercLVILu2ahEHV">Get it →</a></span></div></div></article>
+<article class="card" data-cat="commerce">
+ <div class="cover" style="--c:#9A3412"><div class="cover-top"><span class="num">11</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V9l8-5 8 5v9M9 18v-5h6v5"/></svg><span>COMMERCE</span></div><img src="assets/airbnb.png" alt="Actual Airbnb Host Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Airbnb Host Ops Kit</h3><p>Occupancy, ADR, RevPAR, break-even nights, pricing calculator, guest messages.</p><div class="row"><strong>$39</strong><span><a href="airbnb-host-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_9qaVtIAV60QYfmsniOiqPCCicD6aRgphzXGHR2XwNFj">Get it →</a></span></div></div></article>
+<article class="card" data-cat="creators">
+ <div class="cover" style="--c:#365314"><div class="cover-top"><span class="num">12</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a2 2 0 012-2h13v14H6a2 2 0 00-2 2zM4 18a2 2 0 012-2h13"/></svg><span>CREATORS</span></div><div class="cover-type"><span>Course</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Course Creator Ops Kit</h3><p>Launch funnel, refund maths, break-even students, launch email sequence.</p><div class="row"><strong>$49</strong><span><a href="course-creator-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_MQJUAYEm3ZguQszbJKHHpomuZRLs9GCf4Sz9O1d5iBV">Get it →</a></span></div></div></article>
+<article class="card" data-cat="local">
+ <div class="cover" style="--c:#155E75"><div class="cover-top"><span class="num">13</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>LOCAL BUSINESS</span></div><div class="cover-type"><span>Clinic</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Clinic Ops Kit</h3><p>Appointments & recall, no-show and collection rates, patient message templates.</p><div class="row"><strong>$49</strong><span><a href="clinic-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_B3dhlMqnIUhUsiiYeCNoVY1c2dhax7Bxn5DfF3YkPKU">Get it →</a></span></div></div></article>
+<article class="card" data-cat="creators">
+ <div class="cover" style="--c:#581C87"><div class="cover-top"><span class="num">14</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a3 3 0 013 3v5a3 3 0 01-6 0V7a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4"/></svg><span>CREATORS</span></div><div class="cover-type"><span>Podcaster</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Podcaster Ops Kit</h3><p>Episode & sponsor tracker, sponsor rate calculator, guest outreach templates.</p><div class="row"><strong>$39</strong><span><a href="podcaster-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_k9k1jwwb4xldmv6roJ09gTpCThyOYRUgOVTaz0dTnkD">Get it →</a></span></div></div></article>
+<article class="card" data-cat="ai">
+ <div class="cover" style="--c:#1E3A8A"><div class="cover-top"><span class="num">15</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 15c4-6 7 2 11-4l5-4"/></svg><span>AI & SOFTWARE</span></div><img src="assets/saas.png" alt="Actual SaaS Founder Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>SaaS Founder Ops Kit</h3><p>MRR, churn, LTV, CAC and runway tracker, pricing calculator, launch emails.</p><div class="row"><strong>$59</strong><span><a href="saas-founder-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_YiQ4CkYbeJAuWK2aU3cwztXIqbvADOVGJDOvX0z7yNA">Get it →</a></span></div></div></article>
+<article class="card" data-cat="services">
+ <div class="cover" style="--c:#292524"><div class="cover-top"><span class="num">16</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M12 6H6m6 0h6M6 6l-3 6a3.5 3.5 0 006 0L6 6zm12 0l-3 6a3.5 3.5 0 006 0l-3-6z"/></svg><span>SERVICES</span></div><img src="assets/lawyer.png" alt="Actual Lawyer Ops Kit spreadsheet" loading="lazy"></div>
+ <div class="card-body"><h3>Lawyer Ops Kit</h3><p>Matter & deadline tracker, WIP, fee calculator, client intake and update templates.</p><div class="row"><strong>$59</strong><span><a href="lawyer-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_KKpdg2uYlIWpJwWIZ6aRZzqRDCwVLB2ODrne14NiqNO">Get it →</a></span></div></div></article>
+<article class="card" data-cat="local">
+ <div class="cover" style="--c:#854D0E"><div class="cover-top"><span class="num">17</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12a4 4 0 108 0 4 4 0 00-8 0zM12 8l-2-4h4z"/></svg><span>LOCAL BUSINESS</span></div><div class="cover-type"><span>Wedding</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Wedding Vendor Ops Kit</h3><p>Enquiry pipeline, date-conflict flags, package pricing, run-sheet SOP.</p><div class="row"><strong>$49</strong><span><a href="wedding-vendor-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_MT3Ya6k49WRs5YD8fYXNTD5zCD4zUHIxhFn8U0cpjdU">Get it →</a></span></div></div></article>
+<article class="card" data-cat="creators">
+ <div class="cover" style="--c:#3F6212"><div class="cover-top"><span class="num">18</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><span>CREATORS</span></div><div class="cover-type"><span>Newsletter</span><small>INARA OPS KIT</small></div></div>
+ <div class="card-body"><h3>Newsletter Writer Ops Kit</h3><p>Subscriber & sponsor tracker, open and click rates, sponsor rate calculator.</p><div class="row"><strong>$39</strong><span><a href="newsletter-writer-ops-kit.html">Guide</a><a class="buy" href="https://buy.polar.sh/polar_cl_J2VHcnD1RcHonMVfkD2POO8e5MIrwGxawhT5j2pL2Ge">Get it →</a></span></div></div></article>
+</div></section>
 
-<h2>How INARA kits work</h2>
-<ol><li><strong>Download instantly</strong> — spreadsheets (Excel/Google Sheets compatible) plus docs/PDFs in one zip.</li>
-<li><strong>Replace the marked placeholders</strong> once and save your master copy.</li>
-<li><strong>Run the weekly review</strong> in each kit — pipeline, follow-ups, numbers, in minutes.</li></ol>
-<p>Templates and spreadsheets, not software: nothing to log into, no subscription. If a kit isn't as described, reply to your purchase email about a refund.</p>
+<section><div class="sec-head"><h2>How it works</h2></div><div class="steps">
+<div class="step"><b>01</b><h3>Download</h3><p>Checkout via Polar, files arrive instantly. Excel / Google Sheets compatible.</p></div>
+<div class="step"><b>02</b><h3>Replace the examples</h3><p>Every sheet ships with worked example rows and a Start Here guide. Amber cells are yours to edit.</p></div>
+<div class="step"><b>03</b><h3>Run it weekly</h3><p>Dashboards, overdue flags and calculators do the remembering. You do the work that pays.</p></div></div></section>
 
-<h2>Read the methods free</h2>
-<ul>
-<li><a href="ai-agency-client-onboarding-checklist.html">AI agency client onboarding checklist</a></li>
-<li><a href="how-to-price-ai-automation-projects.html">How to price AI automation projects</a></li>
-<li><a href="ai-automation-client-pipeline-tracker.html">What to track in a client pipeline</a></li>
-<li><a href="automation-workflow-templates.html">Automation workflow templates</a></li>
-</ul>
-<p class="small">Each product card above links to its full guide. The guides give away the method; the kits are the shortcut.</p>
-</div></main>
-<footer><div class="wrap">INARA — digital operations templates by Inara Inc. Questions: use the support email on your Polar receipt.</div></footer>
-</body></html>
+<section id="faq"><div class="sec-head"><h2>Questions</h2></div>
+<details><summary>Is this software?</summary><p>No. These are spreadsheets and documents — yours to keep, no login, no subscription, no seats.</p></details>
+<details><summary>What if it isn't as described?</summary><p>Ask for a refund. If a file doesn't match its description, you shouldn't pay for it.</p></details>
+<details><summary>Can I use a kit with clients?</summary><p>Yes — use the templates in your own business and client work. Just don't resell or redistribute the templates themselves.</p></details>
+<p style="margin:28px 0">Free guides: <a href="how-to-price-ai-automation-projects.html">How to price AI automation projects</a> · <a href="ai-agency-client-onboarding-checklist.html">Client onboarding checklist</a> · <a href="automation-workflow-templates.html">Workflow templates</a></p>
+<details><summary>Where do I start?</summary><p>With the free Client Intake &amp; Pipeline Tracker. If the system fits how you work, your profession's kit is the upgrade.</p></details></section>
+</main>
+<footer class="wrap"><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span><strong>INARA.</strong> Ops kits for every profession.</span><span style="margin-left:auto">© 2026 Inara Inc.</span></footer>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed','false'));
+b.setAttribute('aria-pressed','true');const f=b.dataset.f;
+document.querySelectorAll('.card').forEach(c=>c.hidden=f!=='all'&&c.dataset.cat!==f);}));
+</script></body></html>
