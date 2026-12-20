@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salon &amp; Gym Membership Tracker: MRR, Churn, No-Shows and Package Sessions in One Spreadsheet</title>
+<meta name="description" content="A membership and appointments tracker for salons, barbers, gyms and studios — MRR, renewal flags, churn, no-show rate, package sessions remaining, staff commission — plus a pricing calculator and 12 rebooking/winback messages.">
+<link rel="canonical" href="https://inarainc.github.io/salon-gym-ops-kit.html">
+<style>
+:root{--ink:#1F2937;--teal:#0F766E;--muted:#6B7280;--line:#E5E7EB;--bg:#F0FDF9}
+*{box-sizing:border-box}body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:0;line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.brand{font-weight:700}.brand span{color:var(--teal)}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:.95rem}
+main{padding:48px 0 64px}h1{font-size:2.2rem;line-height:1.18;margin:.2em 0}h2{margin-top:2.2em;line-height:1.25}h3{margin-top:1.6em}
+.lede{font-size:1.12rem;color:#374151}.accent{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
+.btn.ghost{background:#fff;color:var(--teal);border:2px solid var(--teal)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:24px 0}
+table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:var(--ink);color:#fff}
+li{margin:6px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:28px 0 40px}.small{color:var(--muted);font-size:.92rem}
+code{background:#F3F4F6;padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><a href="index.html" style="color:inherit;text-decoration:none">Inara <span>Ops Kits</span></a></div>
+<nav><a href="ai-agency-client-onboarding-checklist.html">Onboarding</a><a href="how-to-price-ai-automation-projects.html">Pricing</a><a href="automation-workflow-templates.html">Workflows</a></nav></div></header>
+<main><div class="wrap">
+<h1>The salon &amp; gym operating system: members, appointments, packages — one spreadsheet</h1>
+<p class="lede">Most salons and gyms run on a booking app and a feeling. The booking app knows who is coming Thursday; it does not tell you your monthly recurring revenue, who quietly stopped coming six weeks ago, or how many paid-for package sessions you still owe. Those three numbers decide whether the business is healthy — and they fit in one honest spreadsheet.</p>
+
+<h2>The four pieces</h2>
+<table>
+<tr><th>Piece</th><th>What it answers</th><th>How it works</th></tr>
+<tr><td><strong>Members</strong></td><td>Who is renewing, and who is drifting?</td><td>One row per member with status (Active / Paused / Cancelled / Expired), renewal date and the fee you actually charge. Renewals flag <strong>RENEW THIS WEEK</strong> and <strong>OVERDUE</strong> automatically; MRR counts Active members only.</td></tr>
+<tr><td><strong>Appointments</strong></td><td>What is my real no-show rate?</td><td>Every booking logged — Completed, No-show, Cancelled. No-show rate = no-shows ÷ (completed + no-shows). Log only completed visits and the rate always reads zero, which teaches you nothing.</td></tr>
+<tr><td><strong>Packages</strong></td><td>How many sessions do I still owe?</td><td>Total, used and remaining sessions per package, with per-session value and <em>unused value</em> — money clients paid for sessions not yet delivered. That is a liability, not profit, and it flags <strong>EXPIRING SOON</strong> and <strong>FINISHED — REBOOK</strong>.</td></tr>
+<tr><td><strong>Staff commission</strong></td><td>What do I owe each person?</td><td>Completed service revenue pulls automatically per staff member; set each commission % and the amount due calculates. No end-of-month archaeology through the diary.</td></tr>
+</table>
+
+<h2>Price a membership from your costs, not your competitors</h2>
+<p>Copying the gym down the road copies their rent, their wages and their mistakes. Price from your own numbers instead:</p>
+<ol>
+<li><strong>Break-even price</strong> = monthly fixed costs ÷ expected active members + variable cost per member. With $4,550 fixed costs, 120 members and $6 variable cost, that is $43.92.</li>
+<li><strong>Recommended price</strong> = break-even ÷ (1 − target margin). At a 25% margin: $58.56, rounded up to a clean <strong>$60</strong>.</li>
+<li><strong>Break-even members</strong> at $60: 85. Below 85 members you lose money every month; at 120 you clear roughly $1,930 before tax and one-offs.</li>
+</ol>
+<p>Then price the variants from the same base: an annual plan at 15% off is $612; a 10-session package at 15% off single sessions ($40) is $340, or $34 a session — check that still covers commission and consumables. And know your treadmill: at 5% monthly churn and 120 members, you must replace 6 members a month just to stand still. That number is your minimum sales target, whether you set one or not.</p>
+<p>Honest caveat: a calculator gives you a cost-based floor, not a promise the market will pay it. If your floor is above what your area supports, the answer is lower fixed costs, more members per square metre, or a sharper offer — not quietly pricing below break-even and hoping volume saves you.</p>
+
+<h2>Messages that fill the diary</h2>
+<ul>
+<li><strong>Rebook before they leave.</strong> The cheapest appointment to sell is the next one, sold at the till. The nudge template names a specific slot, not "book soon!"</li>
+<li><strong>Renewal at 7 days, not after.</strong> A reminder before the charge prevents the failed payment and the awkward chase.</li>
+<li><strong>Package expiring = goodwill message.</strong> "You have 2 sessions left, they expire Friday" books sessions and sells the next pack in one text.</li>
+<li><strong>Winback at 30/60/90 days.</strong> Ask what you could have done better, log the answers, and stop after the third message. Gracious beats desperate.</li>
+<li><strong>Only message people who agreed to it,</strong> and honour opt-outs immediately — check your local marketing and privacy rules.</li>
+</ul>
+
+<h2>The 20-minute Monday review</h2>
+<ol>
+<li><strong>Renewals:</strong> who flags RENEW THIS WEEK? Message them today.</li>
+<li><strong>Churn:</strong> who cancelled in the last 30 days, and what reason is in the Notes column?</li>
+<li><strong>No-shows:</strong> rate up or down? Same names, same time slots?</li>
+<li><strong>Packages:</strong> expiring within 14 days and finished-not-rebooked — your warmest sales list. Message them first.</li>
+<li><strong>Money:</strong> MRR vs last Monday. One number, same time each week.</li>
+</ol>
+
+<div class="card">
+<h2 style="margin-top:0">Get the Salon &amp; Gym Ops Kit — $49</h2>
+<p>Membership &amp; appointments tracker (MRR, churn, no-show rate, package sessions, staff commission), pricing &amp; membership calculator, 12 rebooking and winback message templates, and opening/closing/hygiene checklists. One-time payment, free updates, no subscription.</p>
+<p><a class="btn" href="https://buy.polar.sh/polar_cl_fXTofy85i9iB8kga2HE5LB0FYEPDPercLVILu2ahEHV">Get the Salon &amp; Gym Ops Kit — $49</a></p>
+<p class="small">Honest notes: templates and spreadsheets, not software and not accounting, employment, contract, health or licensing advice. Hygiene, membership contracts, no-show fees and staff pay follow your local rules and agreements — the kit says so plainly. Example figures are illustrations, not income promises.</p>
+</div>
+
+<p>Running a different kind of business? See the other <a href="index.html">Inara Ops Kits</a> — same engine, tuned per niche.</p>
+</div></main>
+<footer><div class="wrap">Inara Ops Kits — operations templates for small businesses. Built to be used weekly, not admired once.</div></footer>
+</body>
+</html>
