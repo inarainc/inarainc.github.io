@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline Leak Score — INARA</title>
+<meta name="description" content="Five numbers. One honest estimate of what missed follow-ups cost your agency, coaching or freelance pipeline each month. Free tracker to fix it.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="INARA">
+<meta property="og:title" content="What's your pipeline leak score? — INARA">
+<meta property="og:description" content="Leads, reply time, missed follow-ups, deal size, close rate. Arithmetic on your numbers — not a benchmark.">
+<meta property="og:url" content="https://inarainc.github.io/leak-score.html">
+<meta property="og:image" content="https://inarainc.github.io/assets/inara-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://inarainc.github.io/leak-score.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}:root{--paper:#F4F1EA;--ink:#141310;--mut:#625D52;--acc:#E4572E;--teal:#0F766E}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:2px solid var(--ink)}nav{display:flex;align-items:center;gap:16px;padding:14px 0}
+.logo{width:42px;height:42px}.word{font-family:Fraunces,serif;font-weight:900;font-size:30px;letter-spacing:.14em}.word i{color:var(--acc);font-style:normal}
+nav .links{margin-left:auto;display:flex;gap:26px;font:600 12px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.12em}nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 22px;text-decoration:none;font-weight:700;border:2px solid var(--ink);cursor:pointer;font-size:16px}
+.btn:hover{background:var(--acc);border-color:var(--acc)}.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.kicker{font:600 12px 'IBM Plex Mono';letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;align-items:center}.kicker:before{content:"";width:44px;height:8px;background:var(--acc)}
+h1{font-family:Fraunces,serif;font-size:clamp(48px,7.5vw,104px);line-height:.92;letter-spacing:-.02em;margin:22px 0;font-weight:900;max-width:12ch}
+h1 em{font-style:italic;color:var(--teal)}h2{font-family:Fraunces,serif;font-size:clamp(32px,4.5vw,54px);line-height:1;margin:0 0 16px}
+.hero{padding:56px 0 40px}.lede{font-size:20px;line-height:1.55;color:#35312A;max-width:56ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;padding:20px 0 64px}
+.panel{border:2px solid var(--ink);background:#FBF9F4;padding:32px;box-shadow:12px 12px 0 var(--ink)}
+.panel.dark{background:var(--ink);color:var(--paper);box-shadow:12px 12px 0 var(--acc)}
+label{display:block;font:600 12px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.12em;margin:22px 0 8px}
+label:first-child{margin-top:0}
+input{width:100%;padding:14px;font-size:20px;font-weight:700;border:2px solid var(--ink);background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}
+.hint{color:var(--mut);font-size:14px;margin-top:6px;line-height:1.45}
+.score{font-family:Fraunces,serif;font-size:clamp(90px,12vw,150px);line-height:.85;font-weight:900;color:#FFB59D}
+.score small{font-size:28px;color:var(--paper)}
+.verdict{font-family:Fraunces,serif;font-size:30px;line-height:1.15;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:12px 0;border-bottom:1px solid #4a463d}td:last-child{text-align:right;font-weight:800}
+.assump{border-left:6px solid var(--acc);padding:6px 0 6px 20px;line-height:1.65;color:#35312A;max-width:72ch}
+section{padding:56px 0;border-top:2px solid var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{border:2px solid var(--ink);background:#FBF9F4;padding:26px}.card b{font-family:Fraunces,serif;font-size:44px;color:var(--acc);display:block}
+.card h3{font-family:Fraunces,serif;font-size:26px;margin:10px 0}.card p{color:var(--mut);line-height:1.6}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.facts{font:600 12px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.1em;color:var(--mut);line-height:2}
+footer{border-top:2px solid var(--ink);padding:30px 0 48px;color:var(--mut);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:900px){.grid,.cols{grid-template-columns:1fr}nav .links a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="wrap"><nav><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#141310"/><path d="M10 34V10h5l14 17V10h5v24h-5L15 17v17z" fill="#F4F1EA"/><circle cx="34" cy="34" r="3.2" fill="#E4572E"/></svg><span class="word">INARA<i>.</i></span><span class="links"><a href="/">Home</a><a href="/teardown.html">Teardown — $250</a><a href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Free tracker</a></span></nav></div></header>
+<main class="wrap">
+<div class="hero">
+<p class="kicker">INARA Ops — the leak score</p>
+<h1>Your pipeline isn't empty. <em>It's leaking.</em></h1>
+<p class="lede">Five numbers you already know. One estimate of what the leak costs you every month — arithmetic on <strong>your</strong> inputs, not a benchmark, not a sales pitch dressed as science.</p>
+</div>
+
+<div class="grid">
+<form class="panel" id="calc" aria-label="Leak score calculator">
+<label for="leads">Leads per month</label>
+<input id="leads" type="number" min="0" step="1" value="40" inputmode="numeric">
+<div class="hint">Qualified enquiries, not followers.</div>
+<label for="reply">Typical first reply time (hours)</label>
+<input id="reply" type="number" min="0" step="0.5" value="26" inputmode="decimal">
+<div class="hint">Honest average. Monday lead, Thursday reply = ~72.</div>
+<label for="missed">Follow-ups missed (%)</label>
+<input id="missed" type="number" min="0" max="100" step="1" value="35" inputmode="numeric">
+<div class="hint">Share of leads that never got the follow-up they were owed.</div>
+<label for="deal">Average deal value ($)</label>
+<input id="deal" type="number" min="0" step="50" value="3000" inputmode="numeric">
+<label for="close">Close rate (%)</label>
+<input id="close" type="number" min="0" max="100" step="1" value="20" inputmode="numeric">
+<div class="hint">Of leads you actually work. If you don't know, that is the first leak.</div>
+</form>
+
+<div class="panel dark" aria-live="polite">
+<p class="kicker" style="color:var(--paper)">Leak score — lower is worse</p>
+<div class="score"><span id="score">–</span><small>/100</small></div>
+<p class="verdict" id="verdict"></p>
+<table>
+<tr><td>Expected wins / month</td><td id="wins">–</td></tr>
+<tr><td>Expected revenue / month</td><td id="rev">–</td></tr>
+<tr><td>At risk from missed follow-ups</td><td id="risk">–</td></tr>
+<tr><td>At risk per year</td><td id="riskyr">–</td></tr>
+</table>
+<div class="cta">
+<a class="btn" href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ">Get the free tracker →</a>
+<button class="btn ghost" style="color:var(--paper);border-color:var(--paper)" id="share" type="button">Copy my score</button>
+</div>
+<p class="facts" style="color:#B9B2A4">Free Client Intake &amp; Pipeline Tracker · Excel &amp; Google Sheets<br>Then: Agency Ops Kit $49 · Client Ops Bundle $99 · Teardown $250</p>
+</div>
+</div>
+
+<div class="assump">
+<strong>How this is calculated — read it before you believe it.</strong>
+Expected revenue = leads × close rate × average deal.
+At-risk revenue = expected revenue × missed follow-up %.
+That assumes leads you never followed up would have closed at the same rate as leads you worked — generous to you in one direction, harsh in another, and stated here so you can argue with it.
+Reply time does not change the money figure (we won't invent a multiplier); it only lowers the score: 0 points lost at ≤1 hour, up to 30 points lost at 72+ hours, scaled between. Missed follow-ups cost up to 70 points. Score = 100 − those two penalties.
+This is an estimate from your inputs. It is not a study, not a guarantee, and recovering it is work, not magic.
+</div>
+
+<section>
+<p class="kicker">Why this page exists</p>
+<h2>Question the frame, <em style="color:var(--teal)">not the effort.</em></h2>
+<p class="lede">In December 2026 reporting on Andon Labs' Vending-Bench 2 simulator, an AI agent referred to as Astra was described as winning not by selling the expected product better, but by questioning the assumed product, price and rules of the simulation. That was a simulator — not your agency, and not evidence about your market.</p>
+<p class="lede">The transferable lesson is smaller and harder: most operators assume the problem is <strong>more leads</strong>. Run your own five numbers above. If the leak is follow-up, more leads just pour faster into the same hole.</p>
+</section>
+
+<section>
+<p class="kicker">Fix it in order</p>
+<h2>One list. One owner. <em style="color:var(--teal)">One date.</em></h2>
+<div class="cols">
+<div class="card"><b>01</b><h3>Free tracker</h3><p>Every lead, stage, owner, next action and due date in one sheet. Overdue follow-ups flag themselves. Start today, pay nothing.</p><p><a href="https://buy.polar.sh/polar_cl_sm5qtsAMuGZnYVdtrvpzRwO45pX6C00rYT8Nx3QSMDZ"><strong>Get it free →</strong></a></p></div>
+<div class="card"><b>02</b><h3>Agency Ops Kit — $49</h3><p>The full system around the tracker: pricing calculator, discovery script, proposal template, onboarding SOP, weekly report. One-time, instant download.</p><p><a href="https://buy.polar.sh/polar_cl_1d1xEuxkn2oRFKhPFaOUjUeQWB79XPoNYxuyQ49fUGP"><strong>Get the kit →</strong></a></p></div>
+<div class="card"><b>03</b><h3>Teardown — $250</h3><p>Send the messy pipeline. Get it back in 48 hours cleaned, scored and prioritised, every overdue follow-up flagged. Done for you.</p><p><a href="/teardown.html"><strong>See the teardown →</strong></a></p></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;width:100%"><span>INARA — One company. Every problem.</span><span>Estimates from your inputs · No income promises · One-time prices</span></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+function calc(){
+  const leads=Math.max(0,+$('leads').value||0), reply=Math.max(0,+$('reply').value||0);
+  const missed=Math.min(100,Math.max(0,+$('missed').value||0));
+  const deal=Math.max(0,+$('deal').value||0), close=Math.min(100,Math.max(0,+$('close').value||0));
+  const wins=leads*close/100, rev=wins*deal, risk=rev*missed/100;
+  const replyPenalty=reply<=1?0:Math.min(30,(reply-1)/71*30);
+  const score=Math.max(0,Math.round(100-missed*0.7-replyPenalty));
+  $('score').textContent=score;
+  $('wins').textContent=wins.toFixed(1);
+  $('rev').textContent=money(rev);
+  $('risk').textContent=money(risk)+' / mo';
+  $('riskyr').textContent=money(risk*12)+' / yr';
+  $('verdict').textContent =
+    score>=85?'Tight. Your problem is probably lead volume, not leakage.':
+    score>=65?'Leaking at the edges. The follow-up habit is worth real money.':
+    score>=40?'A serious leak. You are paying to generate leads you then abandon.':
+    'This is not a pipeline. It is a sieve with a logo.';
+  return {score,risk};
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));
+calc();
+$('share').addEventListener('click',async()=>{
+  const {score,risk}=calc();
+  const text='My pipeline leak score: '+score+'/100 — an estimated '+money(risk)+'/month at risk from missed follow-ups. Run yours: https://inarainc.github.io/leak-score.html';
+  try{await navigator.clipboard.writeText(text);$('share').textContent='Copied ✓';}
+  catch(e){$('share').textContent=text;}
+  setTimeout(()=>$('share').textContent='Copy my score',2500);
+});
+</script>
+</body></html>
